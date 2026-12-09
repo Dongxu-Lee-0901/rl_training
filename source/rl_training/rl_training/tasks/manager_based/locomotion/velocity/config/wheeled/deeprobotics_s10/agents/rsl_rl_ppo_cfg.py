@@ -12,7 +12,7 @@ from isaaclab_rl.rsl_rl import RslRlOnPolicyRunnerCfg, RslRlPpoAlgorithmCfg
 class DeeproboticsS10RoughPPORunnerCfg(RslRlOnPolicyRunnerCfg):
     num_steps_per_env = 24
     max_iterations = 50000
-    save_interval = 100
+    save_interval = 25
     experiment_name = "deeprobotics_s10_rough"
     empirical_normalization = False
     clip_actions = 100
@@ -21,7 +21,7 @@ class DeeproboticsS10RoughPPORunnerCfg(RslRlOnPolicyRunnerCfg):
     policy = None
     actor = {
         "class_name": "MLPModel",
-        "hidden_dims": [512, 256, 128],
+        "hidden_dims": [548, 256, 128],
         "activation": "elu",
         "obs_normalization": False,
         "distribution_cfg": {
